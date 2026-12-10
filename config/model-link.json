@@ -1,0 +1,10 @@
+{
+  "cache_root": "~/.cache/model-link",
+  "links": [
+    {
+      "name": "models",
+      "source": "~/models",
+      "mode": "symlink"
+    }
+  ]
+}
