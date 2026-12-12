@@ -5,6 +5,11 @@
       "name": "models",
       "source": "~/models",
       "mode": "symlink"
+    },
+    {
+      "name": "nginx-logs",
+      "source": "/var/log/nginx",
+      "mode": "symlink"
     }
   ]
 }
